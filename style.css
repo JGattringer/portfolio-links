@@ -123,6 +123,7 @@ ul li a {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 12px;
 
   padding: 16px 24px;
 
@@ -137,6 +138,11 @@ ul li a {
   font-weight: 500;
 
   transition: background 0.2s;
+}
+
+ul li a ion-icon {
+  font-size: 18px;
+  flex-shrink: 0;
 }
 
 /* pseudo-selector */

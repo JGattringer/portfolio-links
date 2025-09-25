@@ -7,6 +7,7 @@ Este é um projeto de página de links pessoais desenvolvido como parte de uma a
 ## 🎯 Objetivo Acadêmico
 
 O projeto foi desenvolvido seguindo as diretrizes de um curso de desenvolvimento web, onde o objetivo era aprender conceitos fundamentais de:
+
 - HTML semântico
 - CSS moderno (variáveis CSS, flexbox, animações)
 - JavaScript básico
@@ -32,6 +33,7 @@ O projeto foi desenvolvido seguindo as diretrizes de um curso de desenvolvimento
 ## 🎨 Personalização
 
 Durante o desenvolvimento, foram feitas algumas modificações pessoais no projeto original:
+
 - Ajustes no avatar para formato circular
 - Personalização dos links para perfil próprio
 - Modificações no footer com créditos pessoais
@@ -46,6 +48,7 @@ Durante o desenvolvimento, foram feitas algumas modificações pessoais no proje
 ## 🎓 Contexto Educacional
 
 Este projeto foi desenvolvido como parte do aprendizado em desenvolvimento web front-end, focando em:
+
 - Boas práticas de HTML e CSS
 - Organização de código
 - Responsividade
@@ -76,6 +79,7 @@ curso-web/
 Este projeto foi baseado no conteúdo educacional da [Rocketseat](https://rocketseat.com.br/), especificamente do programa Explorer. O design original e conceito foram desenvolvidos pela equipe da Rocketseat como material de ensino.
 
 ### Modificações Realizadas
+
 - Personalização dos links e informações de perfil
 - Ajustes no design (avatar circular)
 - Customização do footer
